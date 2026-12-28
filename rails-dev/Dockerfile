@@ -1,4 +1,4 @@
-FROM ruby:4.0-slim-bookworm@sha256:dc55d62d20a2260a19b16a2a74d12ee2adff854401b132ed3e4d44b15f0d1662
+FROM ruby:4.1-slim-bookworm@sha256:0f7dc6122f54b98a6e68ffb464742dcad665f1e4009a82635e4c6aa867d55cae
 
 # Install essential packages
 RUN apt-get update && apt-get install -y \
